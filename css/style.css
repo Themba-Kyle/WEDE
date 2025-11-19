@@ -1,0 +1,190 @@
+/* ===== Global Styles ===== */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+nav {
+    background: #222;
+    padding: 10px;
+    text-align: center;
+}
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+nav a:hover {
+    color: #ff9800;
+}
+
+/* Headers */
+h1, h2 {
+    text-align: center;
+    margin-top: 20px;
+}
+h1 {
+    font-size: 2.2rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+h2 {
+    font-size: 1.6rem;
+}
+
+/* Footer */
+footer {
+    background: #222;
+    color: #fff;
+    padding: 15px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+/* Paragraphs */
+p {
+    margin: 15px auto;
+    width: 85%;
+    font-size: 1rem;
+}
+
+/* Links / Buttons */
+a.button, .btn {
+    display: inline-block;
+    background: #6a1b9a;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+a.button:hover, .btn:hover {
+    background: #9c27b0;
+}
+
+/* Forms */
+form {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    max-width: 500px;
+    margin: 20px auto;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+form input, form select, form textarea {
+    width: 95%;
+    padding: 8px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+form input[type="submit"], form input[type="reset"] {
+    background: #6a1b9a;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    width: 48%;
+}
+form input[type="submit"]:hover, form input[type="reset"]:hover {
+    background: #9c27b0;
+}
+
+/* Tables */
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+table th {
+    background: #6a1b9a;
+    color: #fff;
+}
+
+/* ===== Page Backgrounds & Text Colors ===== */
+body.index-page {
+    background: linear-gradient(to bottom, #ffe3e3, #ffffff);
+    color: #444;
+}
+body.index-page h1, body.index-page h2 {
+    color: #e53935; /* red headings */
+}
+
+body.about-page {
+    background: linear-gradient(to bottom, #e0f7fa, #ffffff);
+    color: #01579b;
+}
+body.about-page h1, body.about-page h2 {
+    color: #0277bd; /* deep blue headings */
+}
+
+body.gallery-page {
+    background: linear-gradient(to bottom, #f3e5f5, #ffffff);
+    color: #4a148c;
+}
+body.gallery-page h1 {
+    color: #6a1b9a; /* purple heading */
+}
+body.gallery-page p {
+    color: #7b1fa2;
+}
+
+body.events-page {
+    background: linear-gradient(to bottom, #e8f5e9, #ffffff);
+    color: #1b5e20;
+}
+body.events-page h1, body.events-page h2 {
+    color: #2e7d32; /* green headings */
+}
+
+body.register-page {
+    background: linear-gradient(to bottom, #fff8e1, #ffffff);
+    color: #e65100;
+}
+body.register-page h1, body.register-page h2 {
+    color: #ff6f00; /* orange headings */
+}
+
+body.tables-page {
+    background: linear-gradient(to bottom, #ede7f6, #ffffff);
+    color: #311b92;
+}
+body.tables-page h1, body.tables-page h2 {
+    color: #4527a0; /* indigo headings */
+}
+
+body.contacts-page {
+    background: linear-gradient(to bottom, #e1f5fe, #ffffff);
+    color: #01579b;
+}
+body.contacts-page h1, body.contacts-page h2 {
+    color: #0288d1; /* sky blue headings */
+}
+
+/* ===== Gallery Grid ===== */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    padding: 20px;
+    width: 90%;
+    margin: auto;
+}
+.gallery img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+.gallery img:hover {
+    transform: scale(1.05);
+}
